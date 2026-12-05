@@ -5,10 +5,11 @@
 <h3 align="center">💫 About Me</h3>
 
 <p align="center">
-  <em>I'm a Computer Science graduate from Monash University who enjoys building distributed systems and learning how to make them scalable and reliable.</em>
+  <em>
+    I'm a Computer Science graduate from Monash University who enjoys<br/>
+    building distributed systems and learning how to make them scalable and reliable.
+  </em>
 </p>
-
-<br/>
 
 <table align="center">
   <tr>
@@ -19,8 +20,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
 
 ---
 
